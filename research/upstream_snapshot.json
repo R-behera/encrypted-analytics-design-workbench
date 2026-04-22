@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "A compiler for homomorphic encryption",
+    "nameWithOwner": "google/heir",
+    "stargazerCount": 716,
+    "updatedAt": "2026-04-22T16:51:22Z",
+    "url": "https://github.com/google/heir"
+  },
+  "issues": [
+    {
+      "number": 2886,
+      "title": "Implement CKKS in HEIR",
+      "url": "https://github.com/google/heir/issues/2886"
+    },
+    {
+      "number": 2885,
+      "title": "Add a guide for integrating a new backend into HEIR",
+      "url": "https://github.com/google/heir/issues/2885"
+    },
+    {
+      "number": 2883,
+      "title": "Support padding channels to ensure gapping conditions for 2d conv",
+      "url": "https://github.com/google/heir/issues/2883"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 2894,
+      "title": "fix: fix bug in average pooling rewrite to 2-D convolution",
+      "url": "https://github.com/google/heir/pull/2894"
+    },
+    {
+      "number": 2893,
+      "title": "Implement basis extension",
+      "url": "https://github.com/google/heir/pull/2893"
+    },
+    {
+      "number": 2892,
+      "title": "Make LWE ops more robust",
+      "url": "https://github.com/google/heir/pull/2892"
+    }
+  ]
+}
